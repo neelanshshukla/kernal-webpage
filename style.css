@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000000;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    position: relative;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 80px; /* Increased gap between left and right */
+    max-width: 1200px; /* Made the overall container wider */
+    width: 100%;
+    padding: 40px;
+}
+
+.content {
+    flex: 1;
+}
+
+/* Logo Section */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 5px;
+}
+
+.logo-img {
+                height: 160px; /* Increased logo size */
+}
+
+.logo-text {
+     color:#7959da;
+    font-size: 3.5rem; /* Increased logo text */
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+/* Text */
+h1 {
+    color:#684cbd;
+    font-size: 3.8rem; /* Made the main heading much bigger */
+    line-height: 1.1;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+
+p {
+    font-size: 1.4rem; /* Increased paragraph text */
+    color: #4e336f;
+    margin-bottom: 45px;
+}
+
+/* Buttons */
+.actions {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 14px 28px; /* Made buttons larger and easier to click */
+    text-decoration: none;
+    font-size: 1.1rem; /* Increased button text */
+    font-weight: 500;
+    border-radius: 30px;
+}
+
+.btn-download {
+    background: #ffffff;
+    color: #000000;
+}
+
+.btn-github {
+     background: #ffffff;
+    border: 1px solid #333333;
+    color: #000000;
+}
+
+/* Terminal */
+.terminal {
+    flex: 1;
+    background: #151515;
+    border: 4px solid #383838;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.terminal-header {
+    background: #111111;
+    padding: 12px 18px;
+    font-family: monospace;
+    font-size: 0.95rem; /* Increased terminal header */
+    color: #888888;
+    border-bottom: 1px solid #333333;
+}
+
+.terminal-body {
+    padding: 25px;
+    font-family: monospace;
+    font-size: 1.1rem; /* Increased terminal text */
+    line-height: 1.6;
+    color: #d4d4d4;
+}
+
+/* Terminal Colors */
+.prompt { color: #ffffff; font-weight: bold; }
+.output { color: #666666; }
+.comment { color: #666666; font-style: italic; }
+.keyword { color: #f87171; }
+.func { color: #93c5fd; }
+
+#name {
+    position: absolute;
+    bottom: 20px; 
+    width: 100%;  
+    text-align: center;
+    color: #7752a4; 
+    font-size: 1.2rem;
+}
+
+
+/* Mobile */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        gap: 50px;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2.8rem; /* Adjusted for mobile */
+    }
+}
