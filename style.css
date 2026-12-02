@@ -18,8 +18,8 @@ body {
 .container {
     display: flex;
     align-items: center;
-    gap: 80px; /* Increased gap between left and right */
-    max-width: 1200px; /* Made the overall container wider */
+    gap: 80px; 
+    max-width: 1200px; 
     width: 100%;
     padding: 40px;
 }
@@ -37,12 +37,12 @@ body {
 }
 
 .logo-img {
-                height: 160px; /* Increased logo size */
+                height: 160px; 
 }
 
 .logo-text {
      color:#7959da;
-    font-size: 3.5rem; /* Increased logo text */
+    font-size: 3.5rem; 
     font-weight: 900;
     letter-spacing: 2px;
 }
@@ -50,14 +50,14 @@ body {
 /* Text */
 h1 {
     color:#684cbd;
-    font-size: 3.8rem; /* Made the main heading much bigger */
+    font-size: 3.8rem; 
     line-height: 1.1;
     margin-bottom: 25px;
     letter-spacing: -1px;
 }
 
 p {
-    font-size: 1.4rem; /* Increased paragraph text */
+    font-size: 1.4rem; 
     color: #4e336f;
     margin-bottom: 45px;
 }
@@ -69,9 +69,9 @@ p {
 }
 
 .btn {
-    padding: 14px 28px; /* Made buttons larger and easier to click */
+    padding: 14px 28px;
     text-decoration: none;
-    font-size: 1.1rem; /* Increased button text */
+    font-size: 1.1rem;
     font-weight: 500;
     border-radius: 30px;
 }
@@ -100,7 +100,7 @@ p {
     background: #111111;
     padding: 12px 18px;
     font-family: monospace;
-    font-size: 0.95rem; /* Increased terminal header */
+    font-size: 0.95rem; 
     color: #888888;
     border-bottom: 1px solid #333333;
 }
@@ -108,12 +108,11 @@ p {
 .terminal-body {
     padding: 25px;
     font-family: monospace;
-    font-size: 1.1rem; /* Increased terminal text */
+    font-size: 1.1rem; 
     line-height: 1.6;
     color: #d4d4d4;
 }
 
-/* Terminal Colors */
 .prompt { color: #ffffff; font-weight: bold; }
 .output { color: #666666; }
 .comment { color: #666666; font-style: italic; }
@@ -130,7 +129,6 @@ p {
 }
 
 
-/* Mobile */
 @media (max-width: 900px) {
     .container {
         flex-direction: column;
@@ -138,6 +136,6 @@ p {
         padding: 20px;
     }
     h1 {
-        font-size: 2.8rem; /* Adjusted for mobile */
+        font-size: 2.8rem; 
     }
 }
